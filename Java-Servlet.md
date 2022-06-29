@@ -1,6 +1,8 @@
 # Java Servlet
 ### `Servlet` 이란 
-`Servlet`은 `Java`언어로 웹 프로그래밍을 하려고 만들어진 기술이다. 
+`Servlet`은 `Java`언어로 웹 프로그래밍을 하려고 만들어진 기술이다.
+
+[Oracle JAVA EE 5 tutorial](https://docs.oracle.com/javaee/5/tutorial/doc/bnafe.html)
 
 <br>
 
